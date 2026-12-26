@@ -1,0 +1,403 @@
+{
+  "source": "Amazon Berkeley Objects",
+  "credit": "© Amazon.com",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "dataset": "https://registry.opendata.aws/amazon-berkeley-objects/",
+  "changes": "Кадрирование, замена фона, масштабирование, тени, композиция, WebP",
+  "products": {
+    "B0845BQBZN": {
+      "title": "Flavia Women's Pink Running Shoes-4 UK (36 EU) (5 US) (FKT/ST-1905/PNK)",
+      "model": "FKT/ST-1905/PNK",
+      "photos": {
+        "81rr7CwtmFL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe181788.jpg",
+        "81zeSoAH0AL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2c/2cadce44.jpg",
+        "81pIUbPepVL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5d344c63.jpg",
+        "81X1pY7Sn8L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/559458c3.jpg",
+        "91zGPDj5HkL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/7778b0bd.jpg"
+      }
+    },
+    "B078GV4F8H": {
+      "title": "Amazon Brand - 206 Collective Men's Concord Leather Plain-Toe Oxford, Cognac, 7.5 2E US",
+      "model": "Concord Leather Plain-toe Oxford",
+      "photos": {
+        "81KyIUQIZSL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/6730c9ea.jpg",
+        "81NtDLt6wIL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2110f186.jpg",
+        "712ByW4qsbL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa7d9d87.jpg",
+        "71RxM8C8OcL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/071790a5.jpg",
+        "81k1CUxD3kL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/60/6088a6c9.jpg",
+        "713zuQbtiaL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/ace357f6.jpg"
+      }
+    },
+    "B01N19O15D": {
+      "title": "206 Collective Women's Leona Slip-on Loafer, Burgundy, 12 B US",
+      "model": "AW0006ABurgundy",
+      "photos": {
+        "715vi9+CGuL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c0/c08cd71b.jpg",
+        "71PEJPjWmYL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/9602ddaa.jpg",
+        "71QYsKWLT0L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2137224a.jpg",
+        "71+FXRHl6JL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08859c88.jpg",
+        "61n5lUPGRjL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/ba96560b.jpg",
+        "715Qmv4dsJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e0f4afc.jpg"
+      }
+    },
+    "B0833PBPDZ": {
+      "title": "Amazon Brand: The Drop Listilla Flatform Espadrille with Ankle Strap Women's Espadrille Wedge Sandal, 39.5 EU",
+      "model": "Listilla",
+      "photos": {
+        "81QW5jd6qUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6cb734a.jpg",
+        "81-BbWn1yQL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/47397210.jpg",
+        "71HvO1LRKrL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a7f9756.jpg",
+        "71lmI5FsOdL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/340d0480.jpg",
+        "81a3BqCM-JL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/ba41a59e.jpg",
+        "71SulPHSyrL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fd54a1db.jpg"
+      }
+    },
+    "B01NC2W21T": {
+      "title": "Amazon Brand - 206 Collective Men's Pioneer Moc-Toe Lace-up Boot, Brown, 9.5 D US",
+      "model": "AM0017ABrown",
+      "photos": {
+        "81pRzLZ7Z0L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c37020e4.jpg",
+        "810bNnGPmZL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/190aa764.jpg",
+        "811e8nUYxZL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/ebd072f0.jpg",
+        "71uU5yafelL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6e5e7a2.jpg",
+        "81geEDyfrcL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/952c2d62.jpg",
+        "71i2tzsA8lL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/1184ff5b.jpg"
+      }
+    },
+    "B07TTCHS7J": {
+      "title": "Amazon Brand - Symactive Women's Green Running Shoes-4 UK (38 EU) (5 US) (SYM-WS-006B)",
+      "model": "SYM-WS-006B",
+      "photos": {
+        "81XLRFfH+tL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9dbfcacd.jpg",
+        "91x1q+Y6zUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/4729aca0.jpg",
+        "81+YzErrWRL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/affccd84.jpg",
+        "91jK2FmU9nL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45550ec9.jpg",
+        "81H+db1VEaL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/91/9165eaae.jpg",
+        "71Tdd8EDOJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c85a80fe.jpg"
+      }
+    },
+    "B01MYEY4FM": {
+      "title": "Amazon Brand - 206 Collective Women's Madison Ballet Flat, Navy, 10 B US",
+      "model": "AW0004BNavy",
+      "photos": {
+        "61D8HXuOAZL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/27/270910a6.jpg",
+        "61-OoR6vRCL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/463ed32b.jpg",
+        "61BMn9WOzqL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8c2995f7.jpg",
+        "719VkSnqc0L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dc/dcf42f6a.jpg",
+        "61RtUkLwAuL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a0/a03603f9.jpg",
+        "71jlg18ebmL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c7/c71c576b.jpg"
+      }
+    },
+    "B078GMZMHG": {
+      "title": "Amazon Brand - 206 Collective Men's Olympic Casual Lace-Up Sneaker, Navy Suede, 9.5 D US",
+      "model": "AM0037",
+      "photos": {
+        "71g5-fTSZsL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7bfddda2.jpg",
+        "81PJHLQcIwL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6cd0a049.jpg",
+        "71COFQoCMsL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6757b00.jpg",
+        "71yPyKJKdxL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa6c9c69.jpg",
+        "713KCN3U8+L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/044d4d70.jpg",
+        "716fXPNS3vL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4e1955df.jpg"
+      }
+    },
+    "B07MVYLMP4": {
+      "title": "206 Collective Amazon Brand Women's Siri Leather Sandal, Black, 6 B US",
+      "model": "Siri",
+      "photos": {
+        "71CLXk0IRLL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3b/3bb01508.jpg",
+        "71dGFIyjC1L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd6d42ec.jpg",
+        "61kBV8gsaUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80d4e139.jpg",
+        "61erGEwdZ2L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cdee8fe1.jpg",
+        "61OupwRCIhL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/171ab931.jpg",
+        "71th4BUH40L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f1fa6fee.jpg"
+      }
+    },
+    "B08DB9X1D9": {
+      "title": "Bourge Men's D.Grey and Sea Green Running Shoes-6 UK (40 EU) (7 US) (Reef-65)",
+      "model": "Reef-65",
+      "photos": {
+        "71nUq5xYZHL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/85/856ab3c4.jpg",
+        "81WzBHJbx9L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb2f34aa.jpg",
+        "81L8EV8ocAL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14db355d.jpg",
+        "81JWZDZ6kGL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/59/59bfacd9.jpg",
+        "81qj901RXtL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/506d28a1.jpg"
+      }
+    },
+    "B07894K8CC": {
+      "title": "206 Collective Amazon Brand Women's Mercer Dress Pump, Nude Patent Leather, 7.5 B US",
+      "model": "AW0008",
+      "photos": {
+        "61XEVe1J3bL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/9335735c.jpg",
+        "71p+xVGay-L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4ec1360a.jpg",
+        "71GcX2byMOL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7388174.jpg",
+        "618LBrCP3eL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d84e52eb.jpg",
+        "710pqVFqCjL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/2806c247.jpg",
+        "71XiKZDLu5L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/44/44e6f221.jpg"
+      }
+    },
+    "B0746JRX84": {
+      "title": "206 Collective Amazon Brand Women's Bellevue Shearling Ankle Boot, Chestnut, 6.5 B US",
+      "model": "AW0045A",
+      "photos": {
+        "81CWLJEpKmL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1ac1c91f.jpg",
+        "91TIwCtdRGL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/88b23a23.jpg",
+        "71CCxDORJ7L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0ae194cf.jpg",
+        "81Vge8Xr74L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45533ff0.jpg",
+        "81UPC-kcBvL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/00/00b26e02.jpg",
+        "71PHYcUbhlL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a3172db.jpg"
+      }
+    },
+    "B01N5XROXR": {
+      "title": "Amazon Brand - 206 Collective Men's Pike Driving Slip-on Loafer, Black, 9.5 D US",
+      "model": "AM0003ABlack",
+      "photos": {
+        "71B6D4DKz0L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25b6725d.jpg",
+        "717TezbRHIL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83a26719.jpg",
+        "61uONZVpAEL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14d129a0.jpg",
+        "61tpoUgSP2L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/49b68a69.jpg",
+        "71g0p+08xWL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7e/7e57d6f1.jpg",
+        "71weF8+Z58L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2438ac9.jpg"
+      }
+    },
+    "B077559S51": {
+      "title": "The Fix Amazon Brand Women's Violet Twist Strap Soft Footbed Slide Sandal Flat, Olive Velvet, 10 B US",
+      "model": "880319/306",
+      "photos": {
+        "71YEoL5kILL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b0a12ef5.jpg",
+        "718QCtnqzoL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36da3718.jpg",
+        "617SjX1wIOL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c9e98fba.jpg",
+        "71mYD4QmrkL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/62/622eaf6e.jpg",
+        "81MHuIyCGOL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/5321ba81.jpg",
+        "71xx+agYrPL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/1164d0bc.jpg"
+      }
+    },
+    "B07RC78JK5": {
+      "title": "find. Amazon Brand Leather Chunky Chelsea Boots, Brown Tan, US 9",
+      "model": "MARY PE-5812",
+      "photos": {
+        "71OyMwX6edL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ab/abe1952b.jpg",
+        "81rXZRX9zfL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/752b77c2.jpg",
+        "719KsCpy7JL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1cfb39e8.jpg",
+        "71bs83axEuL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c9b027a.jpg",
+        "61yHAJ87CTL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bda17a37.jpg",
+        "61ggKk5Ns2L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25a75db3.jpg"
+      }
+    },
+    "B07DJJ5WJW": {
+      "title": "Amazon Brand - Symbol Men's Charcoal Canvas Sneakers-8 UK (AZ-SH-03G)",
+      "model": "AZ-SH-03G",
+      "photos": {
+        "71N3-z63dvL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/31d97ca0.jpg",
+        "81HS1YzTJfL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacb0a45.jpg",
+        "8111odob2fL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2dbc5c5e.jpg",
+        "810xdzdegiL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/187736ee.jpg",
+        "71A2CiZdiJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c97c8e26.jpg",
+        "71Ecn21KtQL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c7/c7185fa2.jpg"
+      }
+    },
+    "B07PMT5Y8D": {
+      "title": "Amazon Essentials Belice Ballet Flat, Black, 12.5 M US",
+      "model": "Belice",
+      "photos": {
+        "714BktLFdUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/884b6a85.jpg",
+        "71TyDf2RiAL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9d2e9ef4.jpg",
+        "61LXr87tpJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/55f388bc.jpg",
+        "71EgCU5rXnL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/61cdc899.jpg",
+        "71zVOlkbsEL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e643d120.jpg",
+        "71PX-se-2KL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/66/66237216.jpg"
+      }
+    },
+    "B08C3CYHVZ": {
+      "title": "Centrino Men's Brown Fisherman Sandals-11 UK (45 EU) (12 US) (6101-02)",
+      "model": "6101-02",
+      "photos": {
+        "71SU-6RhBpL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b3/b30b0cec.jpg",
+        "71hG+UHVNML": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67e15946.jpg",
+        "71-42mFKDrL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff977b1f.jpg",
+        "71NhKuVLFeL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a71ce640.jpg",
+        "71Og3IEUygL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff24d2df.jpg",
+        "81fxBh+55zL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8449bf1.jpg"
+      }
+    },
+    "B0843B3ZNW": {
+      "title": "Bourge Women's Mauve Running Shoes-7 UK (39 EU) (8 US) (Micam-118)",
+      "model": "Micam-118",
+      "photos": {
+        "81EG2JKssjL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa5ff562.jpg",
+        "91urDTSMd7L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e60b952e.jpg",
+        "91f8aaHNt4L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1a3dc7bc.jpg",
+        "815pPOP1XGL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34309f4c.jpg",
+        "81nfUk5MASL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7c25441.jpg",
+        "610bBCH5H3L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc9b46e7.jpg"
+      }
+    },
+    "B01N4WHPE0": {
+      "title": "Amazon Brand - 206 Collective Women's Brinnon Moto Boot, Black, 6 B US",
+      "model": "AW0010ABlack",
+      "photos": {
+        "81o6HSpPisL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9ebe863.jpg",
+        "81gkcUoEeFL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/63349c5d.jpg",
+        "61UYggmY-9L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/ddb7e999.jpg",
+        "71NnKH1ivbL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/03/03b7dc88.jpg",
+        "71WChFR3ygL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fb/fb9b6026.jpg",
+        "71qiI3deFxL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0ff25b5f.jpg"
+      }
+    },
+    "B07N6WD591": {
+      "title": "206 Collective Men's Boat Shoe Taupe/Tan 11.5 Medium US",
+      "model": "11010",
+      "photos": {
+        "81zxqzQt9tL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ad/ad9bc08a.jpg",
+        "8107ipqDkJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42431e7a.jpg",
+        "81N46rfxXLL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/50dc2a96.jpg",
+        "71Z2G-CQDFL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83efa471.jpg",
+        "81DhxW2QSGL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9e20e8f.jpg",
+        "71umA-QmNuL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/019d3f64.jpg"
+      }
+    },
+    "B072V7HFWF": {
+      "title": "Amazon Brand - The Fix Women's Ellie Studded Mary Jane Ballet Flat, Dark Amethyst, 6 B US",
+      "model": "880151",
+      "photos": {
+        "71v83mtzAaL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22aec100.jpg",
+        "71-gfzDDA8L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/077ff7c5.jpg",
+        "71KMsOObK3L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/88d4a6c7.jpg",
+        "61WA4pFOsvL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/71/717f7650.jpg",
+        "71pAjgaIOEL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/eb3369b8.jpg",
+        "61imfghG1ZL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/0856dde8.jpg"
+      }
+    },
+    "B081D73LX2": {
+      "title": "Fusefit Men's Sapphire Navy Running Shoes-7 UK (41 EU) (8 US) (FFR-412_7)",
+      "model": "FFR-412_7",
+      "photos": {
+        "71LyaMPhGdL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/2580a001.jpg",
+        "81H0Do8GEYL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0ad63c2b.jpg",
+        "81IwcS1eysL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/113cce67.jpg",
+        "81H3573VKtL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/996db816.jpg",
+        "81ytzn9YZyL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/934b500d.jpg",
+        "617gs23YtIL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1f1bbb6.jpg"
+      }
+    },
+    "B072V77LNZ": {
+      "title": "The Fix Amazon Brand Women's Fabiana Tassel Penny Loafer, Black, 10 M US",
+      "model": "880193",
+      "photos": {
+        "71XuBJLzeTL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e5/e5cecfb9.jpg",
+        "71a5xextGnL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/65e70604.jpg",
+        "71LYNZ1GOdL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/166f75aa.jpg",
+        "610wNmPb4RL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b52cc38.jpg",
+        "71acI6Cxb-L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/657938e6.jpg",
+        "71cYcbefmvL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14952507.jpg"
+      }
+    },
+    "B074KRWQ8Y": {
+      "title": "Amazon Brand - The Fix Women's Mika Hiker Boot with Faux Shearling Trim, Autumn Green, 8.5 B US",
+      "model": "880225",
+      "photos": {
+        "81Lzvmj-HCL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/1376583d.jpg",
+        "81m3x0gOliL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0df2f8e.jpg",
+        "81yBz8bSNjL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b0e3a15.jpg",
+        "71zNYNY0igL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83a0e7f4.jpg",
+        "81aZORbLuzL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5d822ec0.jpg",
+        "71FcGfdHKJL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/38/38bf6a51.jpg"
+      }
+    },
+    "B01MV0ZM5W": {
+      "title": "206 Collective Men's Elliott Flip Flop, Tan Nubuck Leather, 13 D US",
+      "model": "AM0009ATan",
+      "photos": {
+        "619ebxgGj0L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/50eb2f94.jpg",
+        "61xJ9oCN3GL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/de3b1b20.jpg",
+        "618Nl5ReOaL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f9/f9b0addb.jpg",
+        "61Rw8n5IfsL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26bd45a4.jpg",
+        "71vSN0kzMFL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2c/2c6d4fb6.jpg",
+        "716msKDPBPL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/124259a5.jpg"
+      }
+    },
+    "B07PJ7P2WB": {
+      "title": "Amazon Essentials Women's Aola Ankle Boot, Taupe, 8 B US",
+      "model": "Aola",
+      "photos": {
+        "81SUE6oLvrL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/eedb49e6.jpg",
+        "81s2ygJFrjL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29375dbc.jpg",
+        "712tg4RFsoL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b1347052.jpg",
+        "71HBcce7btL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/52/522b0bbc.jpg",
+        "61AmmRTm3tL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b82b9187.jpg",
+        "71wFtyLyrtL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1cef2b07.jpg"
+      }
+    },
+    "B084PJY56B": {
+      "title": "Amazon Brand - Arthur Harvey Men's Tan Leather Formal Shoes-11 UK (45 EU) (12 US) (AZ-ST-50)",
+      "model": "AZ-ST-50",
+      "photos": {
+        "81FnFJVuu1L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/91/91421aed.jpg",
+        "91siPPaGO4L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8d49d14.jpg",
+        "81WWaGU11cL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1ae3a2be.jpg",
+        "71jr9JIg26L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04c39d59.jpg",
+        "81Pdf4XN6mL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/4695d87f.jpg",
+        "815xw11eCmL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2bc8b767.jpg"
+      }
+    },
+    "B07L8RQ3QT": {
+      "title": "The Drop Lyon Block Heeled Strappy Sandal, Black, 8.5 (US) 6.5 (UK)",
+      "model": "729012",
+      "photos": {
+        "61BaYmw1fEL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7de226a8.jpg",
+        "61v37m-sodL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aae4b0a6.jpg",
+        "61W5qn3rW-L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/64f8f883.jpg",
+        "51szOKIiMCL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12762f71.jpg",
+        "61cOymJjgIL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34197be8.jpg",
+        "51nZ3JObeAL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aaf73181.jpg"
+      }
+    },
+    "B078GT8TJR": {
+      "title": "206 Collective Amazon Brand Women's Cooper Perforated Slip-on Fashion Sneaker, Black Leather, 8 B US",
+      "model": "CooperPerforatedLeatherSlip-onSneaker",
+      "photos": {
+        "71TqwepEWUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1fed0096.jpg",
+        "71sjnAsWe1L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5ad1ccb5.jpg",
+        "718zL494KnL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5f/5f1d9962.jpg",
+        "71flnR17yFL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46f10ebb.jpg",
+        "71ct3SG65qL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e8e141b2.jpg",
+        "71hsj8grQAL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/ce834f82.jpg"
+      }
+    },
+    "B0746MWPFM": {
+      "title": "Amazon Brand - 206 Collective Women's Balcom Short Back-Zip Shearling Ankle Boot, Sand, 7 B US",
+      "model": "AW0018A",
+      "photos": {
+        "91nvO+HHQdL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/bea4a001.jpg",
+        "91YqqNuB50L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/30/309bbc91.jpg",
+        "91afbzwLBTL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc944533.jpg",
+        "91dQKT9KrBL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8d70dd0.jpg",
+        "81L8GIwl3HL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc684c4c.jpg",
+        "81SxywEodtL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98189c34.jpg"
+      }
+    },
+    "B01N7XNB9Q": {
+      "title": "Amazon Brand - The Fix Women's Foley Tassel Slide Sandal, Bright Orange, 8.5 B US",
+      "model": "880053Bright Orange",
+      "photos": {
+        "61arBmhjtHL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa20e76c.jpg",
+        "71kosrH-XgL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/68369905.jpg",
+        "61XaSxbZ5gL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/edfcf062.jpg",
+        "6163eh7evML": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/685bfd39.jpg",
+        "71Y0Mva9dNL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6cc7b37c.jpg",
+        "71SEMzgUQPL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a0/a04a0757.jpg"
+      }
+    },
+    "B0789K8F95": {
+      "title": "206 Collective Women's Braylon Open-Toe Espadrille Wedge-Low Sandal, navy silk, 7 B US",
+      "model": "AW0055",
+      "photos": {
+        "71zzxm6s6JL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/60/60fa54b3.jpg",
+        "81+N2XrkI9L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c1f49ca.jpg",
+        "717qFdgekNL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9a03ad41.jpg",
+        "711T4T+GTUL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/570be4e7.jpg",
+        "71Z8fgimA7L": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14331730.jpg",
+        "71vAnrOAbvL": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/dea02762.jpg"
+      }
+    }
+  }
+}
